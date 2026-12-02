@@ -27,6 +27,10 @@ import {
   ClipboardList,
 } from "lucide-react";
 
+import {
+  UsersRound,
+} from "lucide-react";
+
 const oxanium = Oxanium({
   subsets: ["latin"],
 });
@@ -40,6 +44,11 @@ const websiteItems = [
     label: "Company",
     href: "/admin/company",
     icon: Building2,
+  },
+  {
+    label: "Our Team",
+    href: "/admin/team",
+    icon: UsersRound,
   },
   {
     label: "Solutions",
@@ -214,9 +223,9 @@ export default function AdminSidebar() {
             <Image
               src="/images/EM web nav logo LightT .png"
               alt="Easymaster IT Solution"
-              width={210}
-              height={58}
-              className="block h-auto w-full object-contain"
+              fill
+              sizes="210px"
+              className="block object-contain"
               priority
             />
           </div>

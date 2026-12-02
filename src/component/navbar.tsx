@@ -658,9 +658,9 @@ export default function Navbar() {
               <Image
                 src="/images/EM web nav logo LightT .png"
                 alt="Easymaster IT Solution"
-                width={210}
-                height={58}
-                className="block h-auto w-full object-contain"
+                fill
+                sizes="210px"
+                className="block object-contain"
                 priority
               />
             </div>
