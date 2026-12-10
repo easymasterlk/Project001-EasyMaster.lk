@@ -503,7 +503,7 @@ const menuData = [
       { label: "Our Story", href: "/company/story", icon: BookOpen },
       { label: "Our Team", href: "/company/team", icon: Users },
       { label: "Careers", href: "/company/careers", icon: Briefcase },
-      { label: "CEO Message", href: "/company/ceo", icon: MessageSquare },
+      { label: "Our Leadership", href: "/company/leadership", icon: MessageSquare },
     ],
   },
   // 2. Project Finder Theme (Yellow/Amber) -> Applied to Solutions
