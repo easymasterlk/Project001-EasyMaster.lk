@@ -55,6 +55,7 @@ import "lenis/dist/lenis.css";
 import Navbar from "../component/navbar";
 import SmoothScroll from "../component/SmoothScroll";
 import AutoReveal from "../component/AutoReveal";
+import Footer from "../component/footer";
 
 
 const geistSans = Geist({
@@ -92,6 +93,8 @@ export default function RootLayout({
         <Navbar />
 
         {children}
+
+        <Footer />
       </body>
     </html>
   );
